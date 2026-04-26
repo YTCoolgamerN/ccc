@@ -1,0 +1,32 @@
+{
+  "name": "DiscordSession",
+  "type": "object",
+  "properties": {
+    "discord_user_id": {
+      "type": "string",
+      "description": "Discord user ID"
+    },
+    "session_id": {
+      "type": "string",
+      "description": "Unique session identifier"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "authenticated",
+        "completed"
+      ],
+      "default": "pending",
+      "description": "Session status"
+    },
+    "fortnite_display_name": {
+      "type": "string",
+      "description": "User's Fortnite display name"
+    }
+  },
+  "required": [
+    "discord_user_id",
+    "session_id"
+  ]
+}
